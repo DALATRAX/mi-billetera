@@ -1,0 +1,9 @@
+{
+  "appId": "com.mibilletera.app",
+  "appName": "Mi Billetera",
+  "webDir": "www",
+  "backgroundColor": "#ecd2e0",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}

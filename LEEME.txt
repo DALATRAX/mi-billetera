@@ -1,0 +1,44 @@
+MI BILLETERA - CÓMO CONVERTIRLA EN APK (paso a paso)
+====================================================
+
+No necesitas instalar nada en tu computador. GitHub (gratis) arma el APK por ti.
+
+1) Crea una cuenta gratis en https://github.com (si ya tienes, entra).
+
+2) Crea un repositorio nuevo:
+   - Arriba a la derecha toca "+" y luego "New repository".
+   - Nombre: mi-billetera
+   - Márcalo como "Private" (privado).
+   - Toca "Create repository".
+
+3) Sube los archivos:
+   - Descomprime este ZIP en tu computador.
+   - En tu repositorio toca "uploading an existing file".
+   - Arrastra TODO el contenido de la carpeta descomprimida (no el ZIP).
+   - Toca "Commit changes".
+
+   IMPORTANTE: la carpeta ".github" es oculta y a veces no se sube al arrastrar.
+   Si después de subir no ves la carpeta ".github" en el repositorio:
+   - Toca "Add file" > "Create new file".
+   - En el nombre escribe exactamente:  .github/workflows/build-apk.yml
+   - Abre el archivo COPIA-build-apk.yml.txt, copia todo su texto y pégalo ahí.
+   - Toca "Commit changes".
+
+4) Espera el APK:
+   - Entra a la pestaña "Actions" del repositorio.
+   - Verás una ejecución llamada "Crear APK". Tarda entre 5 y 10 minutos.
+   - Si no empieza sola: toca "Crear APK" > "Run workflow".
+   - Cuando salga una palomita verde, entra a esa ejecución.
+   - Abajo, en "Artifacts", descarga "MiBilletera-APK". Es un ZIP que adentro tiene app-debug.apk.
+
+5) Instálalo en el celular Android:
+   - Pasa app-debug.apk al celular (WhatsApp, correo, cable o Drive).
+   - Ábrelo. Android te pedirá permiso para "instalar apps de esta fuente": actívalo.
+   - Si sale un aviso de Play Protect, toca "Instalar de todas formas".
+
+NOTAS
+- Tus datos quedan guardados solo en ese celular. Si desinstalas la app, se borran.
+- Si luego se cambia la app, se vuelve a generar el APK y se instala encima
+  sin perder datos (la firma es la misma).
+- Si algo falla en el paso 4, abre la ejecución en rojo, copia el mensaje de error
+  y pégamelo en el chat.
